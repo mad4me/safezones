@@ -1,0 +1,15 @@
+name: safezones
+version: 'v1.0.0'
+main: org.mad4me.safezones.Safezones
+api-version: '1.21'
+prefix: MadChat
+author:  Mad4Me
+folia-supported: true
+description: Just a emote system
+commands:
+  safezone-create:
+    description: "Creates a safe-zone based on a region"
+  safezone-delete:
+    description: "Creates a safe-zone based on a region"
+  safezone-pos:
+    description: "Pos the region"
